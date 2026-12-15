@@ -4,109 +4,142 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About BROOQ | The Art of Individuality</title>
-<meta name="description" content="Discover BROOQ — a modern fashion vision built around individuality, identity and timeless style.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+<meta name="theme-color" content="#090611">
+<title>About BROOQ | Our Identity</title>
+<meta name="description" content="Discover the vision, philosophy and identity behind BROOQ premium fashion.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#090611;--panel:#140e20;--purple:#a77aff;--white:#f8f5ff;--muted:#aaa2b8}
 html{scroll-behavior:smooth}
-body{background:#08070b;color:#f8f5fc;font-family:'DM Sans',sans-serif}
+body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif}
 a{color:inherit;text-decoration:none}
-nav{height:85px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff16}
-.logo{font-size:29px;font-weight:700;letter-spacing:5px}
-.logo span{color:#b98af5}
-.navlinks{display:flex;gap:30px;font-size:11px;letter-spacing:2px;color:#c4bdcc}
-.navlinks a:hover{color:#c49afa}
-.hero{min-height:650px;padding:130px 10%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 75% 45%,#51217a55,transparent 50%),linear-gradient(120deg,#08070b,#100b18)}
-.eyebrow{font-size:10px;letter-spacing:5px;color:#c49afa}
-h1{font-family:'Playfair Display',serif;font-size:clamp(55px,9vw,112px);font-weight:400;line-height:1.08;margin:30px 0}
-h1 span{color:#c49afa;font-style:italic}
-.hero p{max-width:560px;color:#b9b1c2;font-size:15px;line-height:2}
-.section{padding:110px 10%;border-top:1px solid #ffffff12}
-.section h2{font-family:'Playfair Display',serif;font-size:clamp(35px,5vw,60px);font-weight:400;margin:20px 0}
-.section p{max-width:720px;color:#aaa1b4;line-height:2;font-size:14px}
-.statement{background:linear-gradient(120deg,#170d23,#0a080e);text-align:center;padding:110px 12%}
-.statement h2{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,58px);font-weight:400;line-height:1.4}
-.statement h2 span{color:#c49afa}
-.values{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:55px}
-.value{border-top:1px solid #8b58ba;padding-top:25px}
-.value h3{font-family:'Playfair Display',serif;font-size:25px;font-weight:400;margin-bottom:15px}
-.value p{font-size:13px}
-.founder{background:#100b17;text-align:center;padding:100px 20px}
-.founder h2{font-family:'Playfair Display',serif;font-size:clamp(35px,6vw,65px);margin:20px 0 10px}
-.founder p{color:#aaa1b4;font-size:13px}
-.btn{display:inline-block;margin-top:30px;padding:16px 28px;border:1px solid #a77bd3;color:#d7b9fa;font-size:10px;letter-spacing:2px;transition:.3s}
-.btn:hover{background:#a77bd3;color:#08070b}
-footer{padding:35px 7%;border-top:1px solid #ffffff18;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#92899c;font-size:11px}
-footer a:hover{color:#c49afa}
-@media(max-width:700px){.navlinks{gap:12px;font-size:9px}.values{grid-template-columns:1fr}.hero{min-height:550px;padding:90px 8%}.section{padding:80px 8%}nav{padding:0 5%}}
-.reveal{animation:appear 1.2s ease both}
-@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+header{padding:23px 8%;height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff16}
+.logo{font-family:'Playfair Display',serif;font-size:29px;letter-spacing:5px;font-weight:700}
+.logo span{color:var(--purple)}
+nav{display:flex;gap:25px;font-size:13px;color:#d8d1e3}
+nav a:hover{color:var(--purple)}
+.hero{min-height:570px;padding:100px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at center,#28143e 0%,#110b1b 48%,#090611 78%)}
+.eyebrow{color:var(--purple);letter-spacing:5px;font-size:11px;text-transform:uppercase}
+h1{font-family:'Playfair Display',serif;font-size:clamp(55px,9vw,100px);font-weight:400;margin:25px 0}
+h1 span{color:var(--purple)}
+.hero p{max-width:620px;color:#c3bbcf;font-size:15px;line-height:2}
+.line{width:65px;height:1px;background:var(--purple);margin-top:35px}
+.container{max-width:1050px;margin:auto;padding:100px 25px}
+.section-label{color:var(--purple);letter-spacing:4px;font-size:11px;margin-bottom:20px}
+h2{font-family:'Playfair Display',serif;font-size:clamp(34px,5vw,51px);font-weight:500;margin-bottom:25px}
+.story{display:grid;grid-template-columns:1.1fr .9fr;gap:65px;align-items:center}
+.story p{color:var(--muted);font-size:14px;line-height:2;margin-bottom:18px}
+.identity-card{padding:55px 35px;text-align:center;background:linear-gradient(145deg,#28143e,#100b18);border:1px solid #a77aff40}
+.identity-card .mark{font-family:'Playfair Display',serif;font-size:85px;color:var(--purple)}
+.identity-card h3{font-family:'Playfair Display',serif;font-size:26px;margin:15px 0}
+.identity-card p{font-size:11px;letter-spacing:3px;color:var(--muted)}
+.quote-section{padding:100px 25px;text-align:center;background:#120c1b;border-top:1px solid #ffffff13;border-bottom:1px solid #ffffff13}
+.quote-section .mark{font-family:'Playfair Display',serif;font-size:75px;color:var(--purple);line-height:.8}
+blockquote{max-width:850px;margin:25px auto;font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,48px);line-height:1.4}
+.quote-section small{color:var(--purple);letter-spacing:4px;font-size:10px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.value{background:var(--panel);border:1px solid #ffffff13;padding:30px 25px;transition:.3s}
+.value:hover{transform:translateY(-6px);border-color:#a77aff80}
+.value .number{color:var(--purple);font-family:'Playfair Display',serif;font-size:27px}
+.value h3{font-family:'Playfair Display',serif;font-size:23px;margin:17px 0 10px}
+.value p{color:var(--muted);font-size:13px;line-height:1.9}
+.closing{text-align:center;padding:100px 25px;background:radial-gradient(ellipse at center,#27143b,#090611 75%)}
+.closing h2{font-size:clamp(40px,7vw,75px)}
+.closing h2 span{color:var(--purple)}
+.closing p{max-width:590px;margin:auto;color:var(--muted);line-height:1.9;font-size:14px}
+.instagram{display:inline-block;margin-top:30px;padding:15px 28px;border:1px solid var(--purple);font-size:12px;letter-spacing:1px;transition:.3s}
+.instagram:hover{background:var(--purple);color:#090611}
+footer{padding:30px 8%;border-top:1px solid #ffffff16;text-align:center;color:#81788e;font-size:12px;line-height:2}
+footer a{color:#c7a9ff}
+@media(max-width:750px){
+header{height:auto;flex-direction:column;gap:17px;padding:20px 5%}
+nav{gap:16px;flex-wrap:wrap;justify-content:center}
+.story{grid-template-columns:1fr;gap:35px}
+.values{grid-template-columns:1fr}
+.container{padding:75px 23px}
+}
 </style>
 </head>
 <body>
 
+<header>
+<a href="index.html" class="logo">BR<span>OO</span>Q</a>
 <nav>
-<a class="logo" href="index.html">BR<span>OO</span>Q</a>
-<div class="navlinks">
-<a href="index.html">HOME</a>
-<a href="about.html">ABOUT</a>
-<a href="founder.html">FOUNDER</a>
-</div>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="founder.html">Founder</a>
+<a href="contact.html">Contact</a>
 </nav>
-
-<header class="hero">
-<div class="reveal">
-<div class="eyebrow">THE STORY OF BROOQ · EST. 2026</div>
-<h1>More than fashion.<br><span>A statement.</span></h1>
-<p>BROOQ represents a modern perspective on fashion — where individuality meets refined design, and personal identity becomes the ultimate expression of style.</p>
-</div>
 </header>
 
-<section class="section">
-<div class="eyebrow">01 — OUR IDENTITY</div>
-<h2>Defined by individuality.</h2>
-<p>BROOQ is built around one simple belief: style should express who you are. Our vision is to create a distinctive fashion identity that feels contemporary, confident and timeless. Every detail of the brand is intended to communicate character, creativity and purpose.</p>
+<section class="hero">
+<p class="eyebrow">Beyond clothing · Beyond ordinary</p>
+<h1>More Than<br><span>A Brand.</span></h1>
+<p>BROOQ is a vision shaped by passion, individuality and the ambition to create a premium fashion identity that people everywhere can proudly wear.</p>
+<div class="line"></div>
 </section>
 
-<section class="statement">
-<div class="eyebrow">THE BROOQ PHILOSOPHY</div>
-<h2>“True style is not about following the world. <span>It is about defining your own.”</span></h2>
+<section class="container">
+<div class="story">
+<div>
+<p class="section-label">01 — Our Identity</p>
+<h2>Created with a vision.</h2>
+<p>BROOQ began with a simple but meaningful dream: to build a clothing brand that people everywhere would be proud to wear.</p>
+<p>Our ambition is to bring together premium fashion, distinctive design and a strong sense of individuality.</p>
+<p>We believe clothing is more than appearance. It is an expression of personality, confidence and character.</p>
+<p>Every part of the BROOQ identity is guided by the desire to create something distinctive, memorable and meaningful.</p>
+</div>
+<div class="identity-card">
+<div class="mark">B.</div>
+<h3>The BROOQ Identity</h3>
+<p>PASSION · STYLE · INDIVIDUALITY</p>
+</div>
+</div>
 </section>
 
-<section class="section">
-<div class="eyebrow">02 — WHAT DEFINES US</div>
-<h2>Our principles.</h2>
+<section class="quote-section">
+<div class="mark">“</div>
+<blockquote>Luxury is not about being noticed. It is about being remembered.</blockquote>
+<small>THE BROOQ PHILOSOPHY</small>
+</section>
+
+<section class="container">
+<p class="section-label">02 — What Defines Us</p>
+<h2>Our guiding principles.</h2>
 <div class="values">
 <div class="value">
-<h3>Identity</h3>
-<p>Distinctive design begins with a clear identity. BROOQ celebrates individuality and personal expression.</p>
+<div class="number">01</div>
+<h3>Individuality</h3>
+<p>Be original. Let your personal identity speak through what you wear.</p>
 </div>
 <div class="value">
-<h3>Refinement</h3>
-<p>We believe thoughtful details, clean presentation and timeless design create a lasting impression.</p>
+<div class="number">02</div>
+<h3>Premium Vision</h3>
+<p>We aspire to make refinement, thoughtful design and quality central to the BROOQ experience.</p>
 </div>
 <div class="value">
+<div class="number">03</div>
 <h3>Ambition</h3>
-<p>Our vision is to build a brand with a global outlook and a consistent commitment to creativity.</p>
+<p>Great identities are built through dedication, patience and the courage to dream bigger.</p>
 </div>
 </div>
 </section>
 
-<section class="founder">
-<div class="eyebrow">THE VISION BEHIND THE BRAND</div>
-<h2>Bukke Balaji Naik</h2>
-<p>Founder & Creator of BROOQ</p>
-<a href="founder.html" class="btn">DISCOVER THE FOUNDER'S STORY ↗</a>
+<section class="closing">
+<p class="section-label">03 — Our Ambition</p>
+<h2>Be Distinct.<br><span>Be Unforgettable.</span></h2>
+<p>Our journey is just beginning. We aspire to build BROOQ into a premium fashion identity recognised beyond borders.</p>
+<a class="instagram" href="https://www.instagram.com/mrbrooq?jplx=MWpidXh6eGVmZnQ0OA==" target="_blank" rel="noopener noreferrer">DISCOVER @MRBROOQ ↗</a>
 </section>
 
 <footer>
-<span>© 2026 BROOQ. All Rights Reserved.</span>
-<a href="https://instagram.com/brooq" target="_blank" rel="noopener noreferrer">@brooq ↗</a>
-<a href="index.html">BACK TO HOME ↑</a>
+<a href="index.html">BROOQ</a> · © 2026 BROOQ. All Rights Reserved.<br>
+<a href="founder.html">Founder</a> ·
+<a href="contact.html">Contact</a> ·
+<a href="shipping.html">Shipping & Returns</a> ·
+<a href="privacy.html">Privacy Policy</a> ·
+<a href="terms.html">Terms & Conditions</a>
 </footer>
 
 </body>
