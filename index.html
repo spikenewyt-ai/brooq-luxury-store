@@ -4,1202 +4,567 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#09070e">
 <title>BROOQ — Beyond Ordinary</title>
-<meta name="description" content="Discover BROOQ. A new expression of premium fashion, individuality and timeless design.">
-
+<meta name="description" content="BROOQ — Premium fashion. Built on identity.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --black:#07050b;
-  --panel:#100b18;
-  --purple:#965de8;
-  --light:#f5f0fa;
-  --muted:#aaa0b5;
-  --line:rgba(196,154,250,.16);
-  --accent:#c49afa;
-  --deep-purple:#1b1030;
+:root{
+  --black:#090708;
+  --panel:#150d10;
+  --maroon:#641b2b;
+  --red:#a52c45;
+  --silver:#e8e0e1;
+  --muted:#a99da0;
+  --line:rgba(255,255,255,.12);
 }
-*{box-sizing:border-box;margin:0;padding:0}
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   background:var(--black);
-  color:var(--light);
+  color:var(--silver);
   font-family:'DM Sans',sans-serif;
   overflow-x:hidden;
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
-  letter-spacing:.1px;
-}
-
-body::selection{
-  background:var(--purple);
-  color:#fff;
 }
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer}
-img{display:block;width:100%;object-fit:cover}
 .announcement{
-  position:relative;
+  background:#571624;
+  color:#fff;
   text-align:center;
-  padding:12px 15px;
-  background:linear-gradient(90deg,#100b18,#28153d,#100b18);
-  color:#e4d0ff;
+  padding:11px;
   font-size:10px;
-  font-weight:500;
-  letter-spacing:2.5px;
-  border-bottom:1px solid rgba(196,154,250,.2);
+  letter-spacing:3px;
 }
 header{
   position:sticky;
   top:0;
-  z-index:100;
-  background:rgba(7,5,11,.82);
-  backdrop-filter:blur(24px);
-  -webkit-backdrop-filter:blur(24px);
-  border-bottom:1px solid rgba(196,154,250,.16);
-  box-shadow:0 8px 35px rgba(0,0,0,.18);
-  transition:background .35s ease;
+  z-index:50;
+  background:rgba(9,7,8,.92);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--line);
 }
 .nav{
- height:82px;max-width:1400px;margin:auto;
- padding:0 6%;display:flex;
- align-items:center;justify-content:space-between;
+  max-width:1500px;
+  height:86px;
+  margin:auto;
+  padding:0 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
 }
 .logo{
+  font-family:'Playfair Display',serif;
+  font-size:34px;
+  letter-spacing:5px;
+  font-weight:700;
+}
+.chain{
   display:inline-flex;
   align-items:center;
-  font-family:'Playfair Display',serif;
-  font-size:32px;
-  font-weight:700;
-  letter-spacing:5px;
-  color:#fff;
-  text-decoration:none;
-  transition:all .35s ease;
+  letter-spacing:-9px;
+  padding-right:8px;
+  color:#d7c9cb;
+  text-shadow:0 0 15px rgba(255,255,255,.2);
 }
-
-.logo:hover{
-  color:#d4b5ff;
-  text-shadow:0 0 18px rgba(196,154,250,.3);
-}
-.logo .chain{
-  display:inline-block;
-  position:relative;
-  width:43px;
-  height:25px;
-  margin:0 5px;
-  vertical-align:middle;
-  letter-spacing:0;
-}
-
-.logo .chain span{
-  display:none;
-}
-
-.logo .chain::before,
-.logo .chain::after{
-  content:"";
-  position:absolute;
-  top:4px;
-  width:21px;
-  height:15px;
-  border:2px solid #c49afa;
-  border-radius:50%;
-  transform:rotate(-35deg);
-  box-shadow:0 0 8px rgba(196,154,250,.25);
-}
-
-.logo .chain::before{left:2px}
-.logo .chain::after{left:16px}
-.chain span{
- display:inline-block;font-size:31px;
- font-weight:700;
-}
-.navlinks{display:flex;gap:32px}
+.navlinks{display:flex;gap:35px;align-items:center}
 .navlinks a{
-  position:relative;
-  font-size:11px;
+  font-size:10px;
   letter-spacing:2px;
-  color:#d8d0e2;
-  text-decoration:none;
-  transition:color .3s ease;
+  color:#d0c5c7;
+  transition:.3s;
 }
-
-.navlinks a::after{
-  content:"";
-  position:absolute;
-  left:0;
-  bottom:-7px;
-  width:0;
-  height:1px;
-  background:#c49afa;
-  transition:width .3s ease;
+.navlinks a:hover{color:#d47b8d}
+.cart-button{
+  border:1px solid var(--line);
+  background:transparent;
+  color:white;
+  padding:12px 18px;
+  font-size:10px;
+  letter-spacing:2px;
 }
-
-.navlinks a:hover{
-  color:#c49afa;
-}
-
-.navlinks a:hover::after{
-  width:100%;
-}
-.navlinks a:hover{color:#bd91ff}
-.navactions{display:flex;gap:20px;align-items:center}
-.navactions button,.menu-toggle{
- border:0;background:none;color:white;font-size:19px;
-}
-.bag-count{
- font-size:10px;background:var(--purple);
- padding:3px 6px;border-radius:50%;
-}
-.menu-toggle{display:none}
 .hero{
+  min-height:790px;
   position:relative;
-  min-height:850px;
   display:flex;
   align-items:center;
-  padding:100px 8%;
-  overflow:hidden;
+  padding:100px 9%;
   background:
-    linear-gradient(90deg,#08050d 0%,rgba(8,5,13,.94) 35%,rgba(8,5,13,.25) 100%),
+    linear-gradient(90deg,#090708 0%,rgba(9,7,8,.91) 37%,rgba(9,7,8,.18) 100%),
     url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=2200&q=90')
     center 35%/cover no-repeat;
 }
-
-.hero-content{
-  max-width:750px;
-  position:relative;
-  z-index:2;
-}
-
-.hero-tag{
-  color:#c49afa;
-  font-size:11px;
+.hero-content{max-width:760px;position:relative;z-index:2}
+.eyebrow{
+  color:#d17a8c;
+  font-size:10px;
   letter-spacing:5px;
+  text-transform:uppercase;
 }
-
 .hero h1{
   font-family:'Playfair Display',serif;
-  font-size:clamp(70px,10vw,135px);
+  font-size:clamp(65px,10vw,130px);
   line-height:.94;
   font-weight:500;
-  letter-spacing:-5px;
-  margin:35px 0;
+  letter-spacing:-4px;
+  margin:32px 0;
 }
-
-.hero h1 span{
-  color:#bd8df5;
-}
-
-.hero-content p{
+.hero h1 span{color:#bd7181}
+.hero p{
+  color:#d0c4c7;
   max-width:430px;
-  color:#d0c8d8;
+  font-size:14px;
   line-height:2;
-  font-size:15px;
-  margin-bottom:35px;
 }
-
-.hero-actions{
-  display:flex;
-  align-items:center;
-  gap:30px;
-  flex-wrap:wrap;
-}
-
-.hero-actions .btn{
-  padding:18px 28px;
-  background:#965de8;
+.hero-actions{display:flex;gap:25px;align-items:center;margin-top:38px;flex-wrap:wrap}
+.btn{
+  display:inline-block;
+  padding:17px 27px;
+  background:linear-gradient(110deg,#792034,#a43b51);
   color:white;
-  text-decoration:none;
-  font-size:11px;
-  letter-spacing:1.5px;
-}
-
-.hero-link{
-  color:white;
-  text-decoration:none;
-  font-size:11px;
+  font-size:10px;
   letter-spacing:2px;
+  transition:.35s;
+  border:1px solid rgba(255,255,255,.12);
 }
-
-.hero-bottom{
-  display:flex;
-  gap:35px;
-  margin-top:100px;
-  color:#c0b4cc;
-  font-size:9px;
-  letter-spacing:3px;
-}
-
-.hero-number{
+.btn:hover{background:#b04b61;transform:translateY(-3px)}
+.text-link{font-size:10px;letter-spacing:2px}
+.hero-index{
   position:absolute;
   right:8%;
-  top:45px;
-  color:#d4b5ff;
+  bottom:45px;
   font-size:10px;
   letter-spacing:3px;
+  color:#d5c4c8;
 }
-
-.hero-scroll{
-  position:absolute;
-  right:8%;
-  bottom:40px;
-  color:white;
-  font-size:9px;
-  letter-spacing:2px;
-}
-
-.hero-scroll span{
-  display:inline-block;
-  width:35px;
-  height:1px;
-  background:#c49afa;
-  vertical-align:middle;
-  margin-right:12px;
-}
-
-@media(max-width:600px){
-  .hero{
-    min-height:700px;
-    padding:80px 6%;
-    background-position:60% center;
-  }
-
-  .hero h1{
-    font-size:65px;
-    letter-spacing:-2px;
-  }
-
-  .hero-bottom{
-    gap:15px;
-    margin-top:70px;
-    font-size:8px;
-  }
-
-  .hero-number{
-    top:25px;
-    right:6%;
-  }
-}
-.hero-content{
- width:90%;max-width:1250px;margin:auto;
- padding:100px 0;animation:enter 1s ease both;
-}
-.eyebrow{
- color:#c49afa;font-size:11px;
- letter-spacing:4px;text-transform:uppercase;
-}
-.hero h1{
- font-family:'Playfair Display',serif;
- font-size:clamp(58px,9vw,112px);
- font-weight:500;line-height:1.05;
- margin:28px 0;
-}
-.hero h1 em{color:#c29afa;font-weight:500}
-.hero p{color:#d0c8d7;line-height:1.9;max-width:420px;font-size:14px}
-.button{
- display:inline-flex;align-items:center;justify-content:center;
- padding:16px 30px;margin-top:32px;
- background:var(--purple);color:white;
- border:1px solid var(--purple);
- font-size:10px;letter-spacing:2px;
- text-transform:uppercase;transition:.3s;
-}
-.button:hover{background:transparent;transform:translateY(-3px)}
 .section{
- max-width:1400px;margin:auto;
- padding:110px 6%;
+  max-width:1500px;
+  margin:auto;
+  padding:110px 7%;
 }
-.section-head{
- display:flex;justify-content:space-between;
- align-items:end;margin-bottom:45px;gap:20px;
+.section-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:20px;
+  margin-bottom:42px;
 }
-.section h2{
+.section-heading h2{
   font-family:'Playfair Display',serif;
-  font-size:clamp(40px,5.2vw,68px);
+  font-size:clamp(36px,5vw,62px);
   font-weight:500;
-  line-height:1.08;
-  letter-spacing:-1.5px;
-  color:#f8f3fc;
-  margin-bottom:18px;
-  text-wrap:balance;
 }
-.section-head p{color:var(--muted);font-size:12px}
+.section-heading p{
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:1px;
+}
 .categories{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:28px;
-  margin-top:35px;
+  gap:25px;
 }
-
 .category{
   position:relative;
   height:520px;
   overflow:hidden;
-  background:#110d18;
-  border:1px solid rgba(196,154,250,.16);
+  background:var(--panel);
 }
-
 .category img{
   width:100%;
   height:100%;
   object-fit:cover;
-  transition:transform .9s cubic-bezier(.2,.7,.2,1);
+  transition:transform .9s;
 }
-
-.category:hover img{
-  transform:scale(1.07);
-}
-
-.category::after{
+.category:hover img{transform:scale(1.06)}
+.category:after{
   content:"";
   position:absolute;
   inset:0;
-  background:linear-gradient(
-    0deg,
-    rgba(5,3,10,.85),
-    transparent 65%
-  );
-  pointer-events:none;
+  background:linear-gradient(0deg,rgba(5,3,4,.9),transparent 70%);
 }
-
 .category-content{
   position:absolute;
   z-index:2;
-  bottom:35px;
   left:35px;
-  color:#fff;
+  bottom:35px;
 }
-.category{position:relative;height:440px;overflow:hidden}
-.category img{height:100%;transition:transform .8s}
-.category:hover img{transform:scale(1.06)}
-.category:after{
- content:"";position:absolute;inset:40% 0 0;
- background:linear-gradient(transparent,rgba(0,0,0,.8));
+.category-content h3{
+  font-family:'Playfair Display',serif;
+  font-size:42px;
+  font-weight:500;
+  margin-bottom:12px;
 }
-.category-info{
- position:absolute;z-index:1;bottom:30px;left:30px;
-}
-.category-info h3{
- font-family:'Playfair Display',serif;font-size:35px;
-}
-.category-info a{
- display:inline-block;margin-top:12px;
- font-size:10px;letter-spacing:2px;
- border-bottom:1px solid white;padding-bottom:5px;
+.category-content span{
+  font-size:10px;
+  letter-spacing:3px;
 }
 .products{
   display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:28px;
-  margin-top:35px;
-  align-items:start;
+  gap:22px;
 }
-
 .product-card{
-  background:#100c17;
-  border:1px solid rgba(196,154,250,.12);
+  background:#120c0e;
+  border:1px solid var(--line);
+  transition:.4s;
   overflow:hidden;
-  transition:transform .4s ease,border-color .4s ease;
 }
-
 .product-card:hover{
   transform:translateY(-7px);
-  border-color:rgba(196,154,250,.5);
+  border-color:#873247;
 }
-
-.product-card img{
-  width:100%;
-  object-fit:cover;
-}
-.product-image{position:relative;overflow:hidden;background:#19131f}
+.product-image{height:350px;overflow:hidden}
 .product-image img{
   width:100%;
-  height:360px;
+  height:100%;
   object-fit:cover;
-  display:block;
-  transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s ease;
+  transition:transform .7s;
 }
-
-.product-card:hover .product-image img{
-  transform:scale(1.055);
-  filter:brightness(1.08);
-}
-.product:hover img{transform:scale(1.06)}
-.product-tag{
- position:absolute;top:14px;left:14px;
- background:#21132f;padding:7px 10px;
- font-size:9px;letter-spacing:1px;
-}
-.product-info{
-  padding:22px 4px;
-  display:flex;
-  flex-direction:column;
-  gap:9px;
-}
-
-.product-info h3{
-  font-family:'Playfair Display',serif;
-  font-size:19px;
-  font-weight:500;
-  letter-spacing:.3px;
-  color:#f5effb;
-}
-
-.product-info p{
-  color:#c49afa;
-  font-size:14px;
-  letter-spacing:.8px;
-}
-.product-info h3{font-size:13px;font-weight:500}
-.product-info p{font-size:12px;color:var(--muted);margin-top:8px}
+.product-card:hover img{transform:scale(1.06)}
+.product-info{padding:20px}
+.product-info h3{font-size:14px;font-weight:500;margin-bottom:9px}
+.product-info p{color:var(--muted);font-size:12px}
 .product-info button{
- margin-top:14px;width:100%;padding:12px;
- border:1px solid var(--line);background:transparent;
- color:white;font-size:10px;letter-spacing:1.5px;
- transition:.3s;
+  margin-top:17px;
+  width:100%;
+  padding:12px;
+  background:transparent;
+  color:white;
+  border:1px solid #70404b;
+  font-size:9px;
+  letter-spacing:2px;
+  transition:.3s;
 }
-.product-info button:hover{background:var(--purple)}
+.product-info button:hover{background:#702236}
 .story{
   display:grid;
   grid-template-columns:1fr 1fr;
-  background:linear-gradient(135deg,#100b18,#1b1029);
+  background:linear-gradient(120deg,#1b0d11,#100b0d);
   align-items:center;
-  overflow:hidden;
-  border:1px solid rgba(196,154,250,.12);
 }
-
-.story > *{
-  min-width:0;
-}
-
-.story img{
-  width:100%;
-  height:560px;
-  object-fit:cover;
-  display:block;
-}
-
-.story-content{
-  padding:65px;
-}
-
+.story img{width:100%;height:570px;object-fit:cover}
+.story-content{padding:60px}
 .story-content h2{
   font-family:'Playfair Display',serif;
-  font-size:clamp(36px,4vw,58px);
-  line-height:1.12;
+  font-size:clamp(38px,5vw,65px);
+  font-weight:500;
+  margin:25px 0;
+}
+.story-content p{color:var(--muted);font-size:13px;line-height:2}
+.story-content .btn{margin-top:30px}
+.statement{
+  text-align:center;
+  padding:125px 7%;
+  background:linear-gradient(120deg,#220e14,#4b1524,#170b0f);
+}
+.statement h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(38px,7vw,85px);
   font-weight:500;
 }
-
-.story-content p{
-  color:#b9afc4;
-  line-height:2;
+.statement p{
+  margin-top:20px;
+  color:#d1bfc3;
+  font-size:11px;
+  letter-spacing:4px;
 }
-.story img{height:520px}
-.story-text{padding:65px}
-.story-text h2{
- font-family:'Playfair Display',serif;
- font-size:48px;font-weight:500;margin:20px 0;
-}
-.story-text p{color:var(--muted);font-size:13px;line-height:2}
 .newsletter{
-  position:relative;
   text-align:center;
-  background:
-    radial-gradient(ellipse at center,rgba(111,55,171,.22),transparent 65%),
-    linear-gradient(135deg,#100b18,#1b1029);
-  padding:115px 20px;
-  border-top:1px solid rgba(196,154,250,.15);
-  border-bottom:1px solid rgba(196,154,250,.15);
+  padding:100px 7%;
+  background:#100b0d;
 }
-
 .newsletter h2{
   font-family:'Playfair Display',serif;
-  font-size:clamp(38px,5vw,62px);
+  font-size:48px;
   font-weight:500;
-  color:#fff;
 }
-
-.newsletter p{
-  color:#b9afc4;
-  line-height:1.9;
-}
-.newsletter h2{
- font-family:'Playfair Display',serif;
- font-size:45px;font-weight:500;margin:15px;
-}
-.newsletter p{color:var(--muted);font-size:13px}
-.newsletter form{
- display:flex;max-width:460px;margin:30px auto 0;
- border-bottom:1px solid #79638e;
-}
+.newsletter p{color:var(--muted);margin:15px 0 28px;font-size:13px}
+.newsletter form{display:flex;max-width:480px;margin:auto}
 .newsletter input{
- flex:1;min-width:0;padding:15px 5px;
- background:transparent;border:0;outline:0;color:white;
+  flex:1;min-width:0;
+  padding:16px;
+  background:#1a1114;
+  border:1px solid var(--line);
+  color:white;
+  outline:none;
 }
 .newsletter button{
- border:0;background:transparent;color:#c49afa;
- letter-spacing:2px;font-size:10px;padding:15px;
-}
-footer{padding:65px 6% 25px;background:#07060a}
-.footer-grid{
- display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:35px;
- max-width:1400px;margin:auto;
-}
-.footer-grid h4{font-size:11px;letter-spacing:2px;margin-bottom:20px}
-.footer-grid p,.footer-grid a{
- color:var(--muted);font-size:12px;line-height:2.3;
- display:block;
-}
-.footer-brand .logo{margin-bottom:20px}
-.footer-bottom{
- max-width:1400px;margin:50px auto 0;
- padding-top:22px;border-top:1px solid var(--line);
- display:flex;justify-content:space-between;gap:15px;
- color:var(--muted);font-size:10px;
-}
-/* CART DRAWER */
-.overlay{
- position:fixed;inset:0;background:rgba(0,0,0,.7);
- z-index:40;opacity:0;pointer-events:none;transition:.3s;
-}
-.overlay.open{opacity:1;pointer-events:auto}
-.drawer{
- position:fixed;z-index:41;right:0;top:0;
- height:100%;width:min(420px,90%);
- background:#100c16;padding:30px;
- transform:translateX(100%);transition:.4s;
-}
-.drawer.open{transform:translateX(0)}
-.drawer-head{display:flex;justify-content:space-between}
-.close{
- background:none;color:white;border:0;font-size:24px;
-}
-.cart-items{margin-top:30px;color:var(--muted);font-size:13px}
-.cart-row{
- display:flex;justify-content:space-between;
- gap:10px;padding:16px 0;border-bottom:1px solid var(--line);
-}
-.cart-total{margin-top:25px;display:flex;justify-content:space-between}
-.cart-checkout{
- width:100%;margin-top:25px;padding:16px;
- border:0;background:var(--purple);color:white;
- letter-spacing:2px;
-}
-/* POPUP */
-.modal{
- position:fixed;inset:0;z-index:50;
- display:grid;place-items:center;padding:20px;
- background:rgba(0,0,0,.8);
- opacity:0;visibility:hidden;transition:.35s;
-}
-.modal.show{opacity:1;visibility:visible}
-.modal-card{
- max-width:460px;width:100%;padding:48px 35px;
- background:#171020;border:1px solid #62418b;
- text-align:center;position:relative;
- transform:translateY(25px);transition:.35s;
-}
-.modal.show .modal-card{transform:translateY(0)}
-.modal-card h2{
- font-family:'Playfair Display',serif;
- font-size:37px;font-weight:500;margin:18px 0;
-}
-.modal-card p{font-size:12px;color:var(--muted);line-height:1.8}
-.modal-card input{
- width:100%;padding:15px;margin-top:25px;
- color:white;background:#0b0810;border:1px solid var(--line);
-}
-.modal-card .button{width:100%;margin-top:12px}
-.reveal{opacity:0;transform:translateY(30px);transition:all .8s}
-.reveal.visible{opacity:1;transform:translateY(0)}
-@keyframes enter{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:850px){
- .nav{height:70px}
- .menu-toggle{display:block}
- .navlinks{
- position:absolute;top:70px;left:0;width:100%;
- display:none;flex-direction:column;gap:0;
- background:#100c16;padding:15px 6%;
- }
- .navlinks.active{display:flex}
- .navlinks a{padding:15px 0;border-bottom:1px solid var(--line)}
- .hero{min-height:620px}
- .products{grid-template-columns:repeat(2,1fr)}
- .product-image img{height:270px}
- .story{grid-template-columns:1fr}
- .story img{height:390px}
- .story-text{padding:40px 25px}
- .footer-grid{grid-template-columns:1fr 1fr}
-}
-@media(max-width:500px){
-  .section{padding:75px 5%}
-
-  .categories{
-    grid-template-columns:1fr;
-    gap:18px;
-  }
-
-  .category{height:420px}
-
-  .products{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:14px;
-  }
-
-  .product-image img{
-    height:220px;
-    object-fit:cover;
-  }
-
-  .section-head{
-    align-items:start;
-    flex-direction:column;
-  }
-
-  .newsletter h2{font-size:35px}
-
-  .footer-grid{
-    grid-template-columns:1fr 1fr;
-    gap:25px;
-  }
-
-  .footer-bottom{flex-direction:column}
-}
-  /* BROOQ PREMIUM NAVIGATION */
-.nav{
-  height:88px;
-  padding:0 7%;
-  transition:all .35s ease;
-}
-
-.nav a{
-  transition:color .3s ease,opacity .3s ease;
-}
-
-.nav a:hover{
-  color:#c49afa;
-  opacity:.85;
-}
-  /* BROOQ CINEMATIC HERO */
-.hero{
-  min-height:760px;
-  background-position:center 35%;
-}
-
-.hero h1{
-  letter-spacing:-2px;
-  line-height:1.05;
-}
-
-.hero p{
-  line-height:1.9;
-}
-
-.hero .btn{
-  transition:transform .3s ease,box-shadow .3s ease;
-}
-
-.hero .btn:hover{
-  transform:translateY(-4px);
-  box-shadow:0 10px 30px rgba(139,85,220,.3);
-}
-  /* BROOQ PREMIUM PRODUCT CARDS */
-.product-card{
-  transition:transform .4s ease;
-}
-
-.product-card:hover{
-  transform:translateY(-7px);
-}
-
-.product-card img{
-  transition:transform .7s ease,filter .5s ease;
-}
-
-.product-card:hover img{
-  transform:scale(1.045);
-  filter:brightness(1.08);
-}
-  /* BROOQ COLLECTION EFFECTS */
-.category-card{
-  overflow:hidden;
-}
-
-.category-card img{
-  transition:transform .8s ease,filter .5s ease;
-}
-
-.category-card:hover img{
-  transform:scale(1.06);
-  filter:brightness(1.12);
-}
-  /* BROOQ BUTTON FINISH */
-button,.btn{
-  transition:all .3s ease;
-}
-
-button:hover,.btn:hover{
-  transform:translateY(-2px);
-  box-shadow:0 8px 24px rgba(139,85,220,.22);
-}
-
-button:active,.btn:active{
-  transform:scale(.97);
-}
-  /* BROOQ SMOOTH PAGE ANIMATIONS */
-html{
-  scroll-behavior:smooth;
-}
-
-.reveal{
-  transition:opacity .8s ease,transform .8s ease;
-}
-
-.reveal.active{
-  opacity:1;
-  transform:translateY(0);
-}
-
-::selection{
-  background:#8b55dc;
-  color:#fff;
-}
-  /* BROOQ MOBILE REFINEMENT */
-@media(max-width:850px){
-  .nav{
-    height:72px;
-    padding:0 5%;
-  }
-
-  .hero{
-    min-height:620px;
-    background-position:center;
-  }
-
-  .section{
-    padding:80px 5%;
-  }
-}
-
-@media(max-width:500px){
-  .hero{
-    min-height:560px;
-  }
-
-  .logo{
-    font-size:25px;
-  }
-
-  .section h2{
-    font-size:36px;
-  }
-}
-  /* BROOQ SIGNATURE PURPLE GLOW */
-.btn{
-  box-shadow:0 4px 18px rgba(139,85,220,.12);
-}
-
-.btn:hover{
-  box-shadow:0 8px 30px rgba(139,85,220,.35);
-}
-
-.logo .chain::before,
-.logo .chain::after{
-  box-shadow:0 0 10px rgba(196,154,250,.4);
-}
-  /* BROOQ PREMIUM FOOTER */
-.footer{
-  border-top:1px solid rgba(196,154,250,.2);
-}
-
-.footer a{
-  transition:color .3s ease,transform .3s ease;
-}
-
-.footer a:hover{
-  color:#c49afa;
-  transform:translateX(4px);
-}
-
-.footer-bottom{
-  border-top:1px solid rgba(255,255,255,.1);
-  letter-spacing:.4px;
-}
-  /* BROOQ — LUXURY CINEMATIC HERO */
-.hero{
-  position:relative;
-  min-height:820px;
-  display:flex;
-  align-items:center;
-  padding:100px 8%;
-  overflow:hidden;
-  background:
-    linear-gradient(90deg,rgba(5,3,10,.96) 0%,rgba(12,5,22,.82) 48%,rgba(5,3,10,.25) 100%),
-    url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=2000&q=90')
-    center 35%/cover no-repeat;
-}
-
-.hero-content{
-  position:relative;
-  z-index:2;
-  max-width:760px;
-  animation:brooqReveal 1.1s ease both;
-}
-
-.hero-tag{
-  display:block;
-  color:#c49afa;
-  font-size:11px;
-  letter-spacing:5px;
-  margin-bottom:32px;
-}
-
-.hero h1{
-  font-family:'Playfair Display',serif;
-  font-size:clamp(65px,9vw,125px);
-  font-weight:500;
-  line-height:.98;
-  letter-spacing:-4px;
-  color:#fff;
-  margin:0;
-}
-
-.hero h1 span{
-  color:#b78ae9;
-}
-
-.hero-content p{
-  max-width:440px;
-  color:#d0c8d8;
-  font-size:15px;
-  line-height:2;
-  margin:30px 0;
-}
-
-.hero-actions{
-  display:flex;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:28px;
-}
-
-.hero-actions .btn{
-  padding:17px 27px;
-  letter-spacing:1.5px;
-}
-
-.hero-link{
-  color:#fff;
-  font-size:11px;
+  padding:0 22px;
+  border:0;
+  background:#792034;
+  color:white;
+  font-size:10px;
   letter-spacing:2px;
-  text-decoration:none;
 }
-
-.hero-bottom{
+footer{
+  background:#070607;
+  border-top:1px solid var(--line);
+  padding:65px 7% 25px;
+}
+.footer-grid{
+  max-width:1500px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:45px;
+}
+.footer-brand p{
+  max-width:320px;
+  color:var(--muted);
+  font-size:12px;
+  line-height:2;
+  margin-top:20px;
+}
+footer h4{font-size:10px;letter-spacing:3px;margin-bottom:22px}
+footer .footer-links{display:flex;flex-direction:column;gap:15px}
+footer .footer-links a{
+  color:var(--muted);
+  font-size:12px;
+}
+footer a:hover{color:#d47b8d}
+.footer-bottom{
+  max-width:1500px;
+  margin:55px auto 0;
+  padding-top:22px;
+  border-top:1px solid var(--line);
   display:flex;
-  gap:35px;
-  margin-top:100px;
-  color:#aaa0b5;
-  font-size:9px;
-  letter-spacing:3px;
+  justify-content:space-between;
+  gap:15px;
+  color:#8c8083;
+  font-size:10px;
 }
-
-.hero-scroll{
-  position:absolute;
-  bottom:35px;
-  right:8%;
-  color:#c5b9d0;
-  font-size:9px;
-  letter-spacing:3px;
-  display:flex;
-  align-items:center;
-  gap:12px;
+.cart-panel{
+  position:fixed;
+  z-index:100;
+  top:0;right:-420px;
+  width:min(400px,100%);
+  height:100vh;
+  background:#130d0f;
+  border-left:1px solid var(--line);
+  padding:30px;
+  transition:right .4s;
 }
-
-.hero-scroll span{
-  width:35px;
-  height:1px;
-  background:#b78ae9;
+.cart-panel.open{right:0}
+.cart-top{display:flex;justify-content:space-between;align-items:center}
+.cart-top button{background:none;border:0;color:white;font-size:25px}
+.cart-items{margin-top:30px;color:var(--muted);font-size:13px;line-height:2}
+.cart-total{margin-top:25px;border-top:1px solid var(--line);padding-top:20px}
+.cart-total button{margin-top:20px;width:100%;border:0}
+@media(max-width:850px){
+  .nav{height:75px;padding:0 5%}
+  .navlinks{gap:15px}
+  .navlinks a{font-size:9px}
+  .hero{min-height:680px;padding:80px 7%;background-position:60% center}
+  .products{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .story{grid-template-columns:1fr}
+  .story img{height:430px}
 }
-
-@keyframes brooqReveal{
-  from{opacity:0;transform:translateY(35px)}
-  to{opacity:1;transform:translateY(0)}
-}
-
-@media(max-width:600px){
-  .hero{
-    min-height:680px;
-    padding:80px 6%;
-  }
-  .hero h1{
-    font-size:65px;
-    letter-spacing:-2px;
-  }
-  .hero-bottom{
-    margin-top:65px;
-    gap:15px;
-    font-size:8px;
-  }
-  .hero-scroll{
-    right:6%;
-    bottom:20px;
-  }
+@media(max-width:560px){
+  .announcement{font-size:8px;letter-spacing:2px}
+  .logo{font-size:27px}
+  .nav{height:auto;min-height:72px;flex-wrap:wrap;padding:15px 5%;gap:14px}
+  .navlinks{order:3;width:100%;justify-content:space-between;padding-bottom:5px}
+  .navlinks a{font-size:8px;letter-spacing:1px}
+  .cart-button{padding:9px 12px;font-size:9px}
+  .hero{min-height:650px;padding:75px 6%;background-position:62% center}
+  .hero h1{font-size:65px;letter-spacing:-2px}
+  .hero p{font-size:12px}
+  .hero-index{right:6%;bottom:20px}
+  .section{padding:75px 6%}
+  .section-heading{display:block}
+  .section-heading p{margin-top:12px}
+  .categories{grid-template-columns:1fr}
+  .category{height:420px}
+  .category-content{left:22px;bottom:25px}
+  .category-content h3{font-size:35px}
+  .products{gap:12px}
+  .product-image{height:230px}
+  .product-info{padding:13px}
+  .product-info h3{font-size:12px}
+  .story-content{padding:35px 25px}
+  .story img{height:330px}
+  .newsletter h2{font-size:38px}
+  .newsletter form{flex-direction:column;gap:10px}
+  .newsletter button{padding:15px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+  .footer-bottom{flex-direction:column}
 }
 </style>
 </head>
 
 <body>
-<div class="announcement">A NEW EXPRESSION OF STYLE — WELCOME TO BROOQ</div>
+<div class="announcement">BROOQ — PREMIUM FASHION. BUILT ON IDENTITY.</div>
 
 <header>
 <nav class="nav">
-<a href="#" class="logo">BR<span class="chain"><span>∞</span></span>Q</a>
-
-<div class="navlinks" id="navlinks">
-<a href="#">HOME</a>
-<a href="#collections">COLLECTIONS</a>
-<a href="#shop">NEW ARRIVALS</a>
-<a href="#story">OUR STORY</a>
-</div>
-
-<div class="navactions">
-<button aria-label="Shopping bag" onclick="openCart()">♧ <span class="bag-count" id="count">0</span></button>
-<button class="menu-toggle" onclick="toggleMenu()" aria-label="Open menu">☰</button>
-</div>
+  <a class="logo" href="index.html">BR<span class="chain">OO</span>Q</a>
+  <div class="navlinks">
+    <a href="index.html">HOME</a>
+    <a href="#collections">COLLECTIONS</a>
+    <a href="#products">SHOP</a>
+    <a href="about.html">ABOUT</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+  <button class="cart-button" onclick="toggleCart()">BAG (<span id="cart-count">0</span>)</button>
 </nav>
 </header>
 
 <main>
 <section class="hero">
   <div class="hero-content">
-    <span class="hero-tag">BROOQ — THE NEW STANDARD</span>
-
-    <h1>
-      WEAR YOUR<br>
-      <span>IDENTITY.</span>
-    </h1>
-
-    <p>
-      Not made to follow.
-      Designed to define.
-      Experience fashion beyond ordinary.
-    </p>
-
+    <span class="eyebrow">THE NEW EXPRESSION OF LUXURY</span>
+    <h1>OWN YOUR<br><span>IDENTITY.</span></h1>
+    <p>Not made to follow. Designed to define. Discover a new expression of premium fashion with BROOQ.</p>
     <div class="hero-actions">
-      <a href="#collections" class="btn">DISCOVER THE COLLECTION ↗</a>
-      <a href="about.html" class="hero-link">OUR STORY</a>
-    </div>
-
-    <div class="hero-bottom">
-      <span>PREMIUM BY DESIGN</span>
-      <span>BUILT ON IDENTITY</span>
+      <a class="btn" href="#collections">EXPLORE COLLECTION ↗</a>
+      <a class="text-link" href="about.html">DISCOVER OUR STORY</a>
     </div>
   </div>
+  <div class="hero-index">01 / THE BROOQ EDITION</div>
+</section>
 
-  <div class="hero-number">01 / BROOQ</div>
-
-  <div class="hero-scroll">
-    <span></span>
-    EXPLORE THE WORLD OF BROOQ
+<section class="section" id="collections">
+  <div class="section-heading">
+    <h2>Curated Collections</h2>
+    <p>FASHION THAT SPEAKS WITHOUT WORDS.</p>
+  </div>
+  <div class="categories">
+    <a class="category" href="#products">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1100&q=85" alt="Women's fashion collection">
+      <div class="category-content"><h3>Women</h3><span>DISCOVER THE EDITION ↗</span></div>
+    </a>
+    <a class="category" href="#products">
+      <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1100&q=85" alt="Men's fashion collection">
+      <div class="category-content"><h3>Men</h3><span>DISCOVER THE EDITION ↗</span></div>
+    </a>
   </div>
 </section>
 
-<section class="section reveal" id="collections">
-<div class="section-head">
-<div>
-<div class="eyebrow">EXPLORE BROOQ</div>
-<h2>Our Collections</h2>
-</div>
-<p>Designed to make an impression.</p>
-</div>
-<div class="categories">
-<a href="#shop" class="category">
-<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=85" alt="Women's fashion campaign">
-<div class="category-info"><h3>Women</h3><span>EXPLORE COLLECTION ↗</span></div>
-</a>
-<a href="#shop" class="category">
-<img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=1000&q=85" alt="Men's fashion campaign">
-<div class="category-info"><h3>Men</h3><span>EXPLORE COLLECTION ↗</span></div>
-</a>
-</div>
+<section class="section" id="products">
+  <div class="section-heading">
+    <h2>The Signature Edit</h2>
+    <p>SELECTED FOR YOUR IDENTITY.</p>
+  </div>
+  <div class="products">
+    <article class="product-card">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85" alt="Essential T-shirt"></div>
+      <div class="product-info"><h3>Essential Signature Tee</h3><p>₹2,499</p><button onclick="addToCart('Essential Signature Tee',2499)">ADD TO BAG +</button></div>
+    </article>
+    <article class="product-card">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=85" alt="Premium jacket"></div>
+      <div class="product-info"><h3>Statement Jacket</h3><p>₹3,299</p><button onclick="addToCart('Statement Jacket',3299)">ADD TO BAG +</button></div>
+    </article>
+    <article class="product-card">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=85" alt="Premium fashion"></div>
+      <div class="product-info"><h3>Modern Form Shirt</h3><p>₹2,799</p><button onclick="addToCart('Modern Form Shirt',2799)">ADD TO BAG +</button></div>
+    </article>
+    <article class="product-card">
+      <div class="product-image"><img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=800&q=85" alt="Premium streetwear"></div>
+      <div class="product-info"><h3>Urban Identity Hoodie</h3><p>₹3,599</p><button onclick="addToCart('Urban Identity Hoodie',3599)">ADD TO BAG +</button></div>
+    </article>
+  </div>
 </section>
 
-<section class="section reveal" id="shop">
-<div class="section-head">
-<div>
-<div class="eyebrow">CURATED FOR YOU</div>
-<h2>Selected Pieces</h2>
-</div>
-<p>Discover the BROOQ aesthetic.</p>
-</div>
-<div class="products" id="products"></div>
+<section class="statement">
+  <h2>Beyond Ordinary.</h2>
+  <p>NOT A TREND. AN IDENTITY.</p>
 </section>
 
-<section class="story reveal" id="story">
-<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85" alt="BROOQ fashion editorial">
-<div class="story-text">
-<div class="eyebrow">THE BROOQ IDENTITY</div>
-<h2>More than fashion.<br>A statement.</h2>
-<p>BROOQ represents individuality, creativity and timeless expression. Our vision is to create a distinctive fashion identity built around confidence, detail and a refined sense of style.</p>
-<a href="#collections" class="button">EXPLORE OUR WORLD ↗</a>
-</div>
+<section class="section">
+  <div class="story">
+    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="BROOQ fashion editorial">
+    <div class="story-content">
+      <span class="eyebrow">THE BROOQ PHILOSOPHY</span>
+      <h2>Wear What Defines You.</h2>
+      <p>BROOQ is built around a simple vision: premium clothing should feel distinctive, meaningful and personal. Fashion is more than what you wear. It is an expression of identity.</p>
+      <a href="about.html" class="btn">EXPLORE OUR STORY ↗</a>
+    </div>
+  </div>
 </section>
 
-<section class="newsletter reveal">
-<div class="eyebrow">THE BROOQ EXPERIENCE</div>
-<h2>Stay in the Loop.</h2>
-<p>Discover new collections, brand stories and exclusive updates.</p>
-<form id="newsletter">
-<input type="email" placeholder="Your email address" required aria-label="Email address">
-<button type="submit">SUBSCRIBE ↗</button>
-</form>
+<section class="newsletter">
+  <span class="eyebrow">ENTER THE WORLD OF BROOQ</span>
+  <h2>Stay in the Edit.</h2>
+  <p>Be part of the BROOQ journey. Discover what's next.</p>
+  <form onsubmit="newsletter(event)">
+    <input type="email" placeholder="Your email address" required>
+    <button type="submit">JOIN US ↗</button>
+  </form>
 </section>
 </main>
 
-
 <footer>
-<div class="footer-grid">
-
-<div class="footer-brand">
-<a href="index.html" class="logo">BR<span class="chain"><span>∞</span></span>Q</a>
-<p>A new expression of premium fashion.<br>Designed around individuality.</p>
-<p style="margin-top:15px">
-Instagram: <a href="https://www.instagram.com/mrbrooq?jplx=MWpidXh6eGVmZnQ0OA==" target="_blank" rel="noopener noreferrer">@mrbrooq</a>
-</p>
-</div>
-
-<div>
-<h4>EXPLORE</h4>
-<a href="index.html">Home</a>
-<a href="#collections">Collections</a>
-<a href="#shop">New Arrivals</a>
-<a href="about.html">Our Story</a>
-</div>
-
-<div>
-<h4>SUPPORT</h4>
-<a href="contact.html">Contact</a>
-<a href="shipping.html">Shipping & Returns</a>
-<a href="privacy.html">Privacy Policy</a>
-<a href="terms.html">Terms & Conditions</a>
-</div>
-
-<div>
-<h4>THE BRAND</h4>
-<a href="about.html">About BROOQ</a>
-<a href="about.html">Our Vision</a>
-<a href="founder.html">Founder</a>
-<p>Founder: Bukke Balaji Naik</p>
-</div>
-
-</div>
-
-<div class="footer-bottom" id="footer">
-<span>© 2026 BROOQ. All Rights Reserved.</span>
-<span>CRAFTED WITH A DISTINCTIVE VISION.</span>
-</div>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="index.html">BR<span class="chain">OO</span>Q</a>
+      <p>Premium fashion. Distinctive identity. Built for those who choose to be beyond ordinary.</p>
+    </div>
+    <div>
+      <h4>EXPLORE</h4>
+      <div class="footer-links">
+        <a href="about.html">Our Story</a>
+        <a href="founder.html">Founder</a>
+        <a href="#collections">Collections</a>
+        <a href="#products">Shop</a>
+      </div>
+    </div>
+    <div>
+      <h4>INFORMATION</h4>
+      <div class="footer-links">
+        <a href="contact.html">Contact</a>
+        <a href="shipping.html">Shipping</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="https://www.instagram.com/mrbrooq?jplx=MWpidXh6eGVmZnQ0OA==" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 BROOQ. All Rights Reserved.</span>
+    <span>FOUNDER — BUKKE BALAJI NAIK</span>
+  </div>
 </footer>
 
-
-<div class="overlay" id="overlay" onclick="closeCart()"></div>
-<aside class="drawer" id="drawer">
-<div class="drawer-head">
-<h2 style="font-family:'Playfair Display';font-weight:500">Your Bag</h2>
-<button class="close" onclick="closeCart()">×</button>
-</div>
-<div class="cart-items" id="cartItems">Your bag is currently empty.</div>
-<div class="cart-total"><span>Subtotal</span><strong id="total">₹0</strong></div>
-<button class="cart-checkout" onclick="alert('Checkout will be available after payment integration.')">CONTINUE TO CHECKOUT</button>
-</aside>
-
-<div class="modal" id="newsletterModal">
-<div class="modal-card">
-<button class="close" onclick="closeModal()" style="position:absolute;right:18px;top:12px">×</button>
-<div class="eyebrow">WELCOME TO BROOQ</div>
-<h2>Enter our world.</h2>
-<p>Be among the first to discover new collections and exclusive brand updates.</p>
-<form id="popupForm">
-<input type="email" placeholder="Your email address" required>
-<button class="button" type="submit">JOIN THE COMMUNITY ↗</button>
-</form>
-</div>
+<div class="cart-panel" id="cart-panel">
+  <div class="cart-top">
+    <h3>YOUR BAG</h3>
+    <button onclick="toggleCart()" aria-label="Close cart">×</button>
+  </div>
+  <div class="cart-items" id="cart-items">Your bag is empty.</div>
+  <div class="cart-total">
+    <p>Total: ₹<span id="cart-total">0</span></p>
+    <button class="btn" onclick="checkout()">CONTINUE</button>
+  </div>
 </div>
 
 <script>
-const products = [
- {name:"Signature Essential",price:2499,tag:"NEW ARRIVAL",image:"photo-1521572163474-6864f9cf17ab"},
- {name:"Urban Expression",price:3299,tag:"FEATURED",image:"photo-1529139574466-a303027c1d8b"},
- {name:"Classic Statement",price:2799,tag:"BROOQ EDIT",image:"photo-1503342217505-b0a15ec3261c"},
- {name:"Modern Heritage",price:3599,tag:"LIMITED EDITION",image:"photo-1515886657613-9f3515b0c78f"}
-];
 let cart=[];
-
-document.getElementById("products").innerHTML=products.map((p,i)=>`
- <article class="product">
- <div class="product-image">
- <span class="product-tag">${p.tag}</span>
- <img src="https://images.unsplash.com/${p.image}?auto=format&fit=crop&w=700&q=85" alt="${p.name}" loading="lazy">
- </div>
- <div class="product-info">
- <h3>${p.name}</h3>
- <p>₹${p.price.toLocaleString("en-IN")}</p>
- <button onclick="addToCart(${i})">ADD TO BAG +</button>
- </div>
- </article>`).join("");
-
-function addToCart(i){
- cart.push(products[i]);
- updateCart();
- document.getElementById("drawer").classList.add("open");
- document.getElementById("overlay").classList.add("open");
+function toggleCart(){
+  document.getElementById('cart-panel').classList.toggle('open');
+}
+function addToCart(name,price){
+  cart.push({name,price});
+  updateCart();
+  document.getElementById('cart-panel').classList.add('open');
 }
 function updateCart(){
- document.getElementById("count").textContent=cart.length;
- document.getElementById("cartItems").innerHTML=cart.length?
- cart.map((p,i)=>`<div class="cart-row"><span>${p.name}</span><span>₹${p.price.toLocaleString("en-IN")} <button class="close" onclick="removeItem(${i})">×</button></span></div>`).join("")
- :"Your bag is currently empty.";
- document.getElementById("total").textContent="₹"+cart.reduce((s,p)=>s+p.price,0).toLocaleString("en-IN");
+  document.getElementById('cart-count').textContent=cart.length;
+  document.getElementById('cart-items').innerHTML=cart.length
+    ?cart.map(item=>`<div>${item.name} — ₹${item.price.toLocaleString('en-IN')}</div>`).join('')
+    :'Your bag is empty.';
+  document.getElementById('cart-total').textContent=
+    cart.reduce((sum,item)=>sum+item.price,0).toLocaleString('en-IN');
 }
-function removeItem(i){cart.splice(i,1);updateCart()}
-function openCart(){
- document.getElementById("drawer").classList.add("open");
- document.getElementById("overlay").classList.add("open");
+function checkout(){
+  alert('BROOQ online checkout is not available yet. Please check back soon.');
 }
-function closeCart(){
- document.getElementById("drawer").classList.remove("open");
- document.getElementById("overlay").classList.remove("open");
+function newsletter(event){
+  event.preventDefault();
+  alert('Thank you for your interest in BROOQ!');
 }
-function toggleMenu(){document.getElementById("navlinks").classList.toggle("active")}
-document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("active")));
-
-const observer=new IntersectionObserver(entries=>{
- entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");observer.unobserve(e.target)}});
-},{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
-
-const modal=document.getElementById("newsletterModal");
-function closeModal(){
- modal.classList.remove("show");
- sessionStorage.setItem("brooqPopupSeen","yes");
-}
-if(!sessionStorage.getItem("brooqPopupSeen")){
- setTimeout(()=>modal.classList.add("show"),4500);
-}
-modal.addEventListener("click",e=>{if(e.target===modal)closeModal()});
-
-function subscribe(form){
- const email=form.querySelector("input").value;
- alert("Thank you for your interest in BROOQ! Email: "+email+". Connect a newsletter service to save subscriptions.");
- form.reset();
- if(form.id==="popupForm")closeModal();
-}
-document.getElementById("newsletter").addEventListener("submit",e=>{e.preventDefault();subscribe(e.target)});
-document.getElementById("popupForm").addEventListener("submit",e=>{e.preventDefault();subscribe(e.target)});
 </script>
 </body>
 </html>
