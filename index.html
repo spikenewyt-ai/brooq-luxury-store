@@ -50,10 +50,35 @@ header{
 .logo{
  font-size:30px;font-weight:700;letter-spacing:5px;
 }
-.chain{
- display:inline-flex;align-items:center;
- letter-spacing:-7px;margin-right:6px;
+.logo .chain{
+  display:inline-block;
+  position:relative;
+  width:43px;
+  height:25px;
+  margin:0 5px;
+  vertical-align:middle;
+  letter-spacing:0;
 }
+
+.logo .chain span{
+  display:none;
+}
+
+.logo .chain::before,
+.logo .chain::after{
+  content:"";
+  position:absolute;
+  top:4px;
+  width:21px;
+  height:15px;
+  border:2px solid #c49afa;
+  border-radius:50%;
+  transform:rotate(-35deg);
+  box-shadow:0 0 8px rgba(196,154,250,.25);
+}
+
+.logo .chain::before{left:2px}
+.logo .chain::after{left:16px}
 .chain span{
  display:inline-block;font-size:31px;
  font-weight:700;
@@ -293,6 +318,166 @@ footer{padding:65px 6% 25px;background:#07060a}
  .newsletter h2{font-size:35px}
  .footer-grid{grid-template-columns:1fr 1fr;gap:25px}
  .footer-bottom{flex-direction:column}
+}
+  /* BROOQ PREMIUM NAVIGATION */
+.nav{
+  height:88px;
+  padding:0 7%;
+  transition:all .35s ease;
+}
+
+.nav a{
+  transition:color .3s ease,opacity .3s ease;
+}
+
+.nav a:hover{
+  color:#c49afa;
+  opacity:.85;
+}
+  /* BROOQ CINEMATIC HERO */
+.hero{
+  min-height:760px;
+  background-position:center 35%;
+}
+
+.hero h1{
+  letter-spacing:-2px;
+  line-height:1.05;
+}
+
+.hero p{
+  line-height:1.9;
+}
+
+.hero .btn{
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+
+.hero .btn:hover{
+  transform:translateY(-4px);
+  box-shadow:0 10px 30px rgba(139,85,220,.3);
+}
+  /* BROOQ PREMIUM PRODUCT CARDS */
+.product-card{
+  transition:transform .4s ease;
+}
+
+.product-card:hover{
+  transform:translateY(-7px);
+}
+
+.product-card img{
+  transition:transform .7s ease,filter .5s ease;
+}
+
+.product-card:hover img{
+  transform:scale(1.045);
+  filter:brightness(1.08);
+}
+  /* BROOQ COLLECTION EFFECTS */
+.category-card{
+  overflow:hidden;
+}
+
+.category-card img{
+  transition:transform .8s ease,filter .5s ease;
+}
+
+.category-card:hover img{
+  transform:scale(1.06);
+  filter:brightness(1.12);
+}
+  /* BROOQ BUTTON FINISH */
+button,.btn{
+  transition:all .3s ease;
+}
+
+button:hover,.btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 24px rgba(139,85,220,.22);
+}
+
+button:active,.btn:active{
+  transform:scale(.97);
+}
+  /* BROOQ SMOOTH PAGE ANIMATIONS */
+html{
+  scroll-behavior:smooth;
+}
+
+.reveal{
+  transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+::selection{
+  background:#8b55dc;
+  color:#fff;
+}
+  /* BROOQ MOBILE REFINEMENT */
+@media(max-width:850px){
+  .nav{
+    height:72px;
+    padding:0 5%;
+  }
+
+  .hero{
+    min-height:620px;
+    background-position:center;
+  }
+
+  .section{
+    padding:80px 5%;
+  }
+}
+
+@media(max-width:500px){
+  .hero{
+    min-height:560px;
+  }
+
+  .logo{
+    font-size:25px;
+  }
+
+  .section h2{
+    font-size:36px;
+  }
+}
+  /* BROOQ SIGNATURE PURPLE GLOW */
+.btn{
+  box-shadow:0 4px 18px rgba(139,85,220,.12);
+}
+
+.btn:hover{
+  box-shadow:0 8px 30px rgba(139,85,220,.35);
+}
+
+.logo .chain::before,
+.logo .chain::after{
+  box-shadow:0 0 10px rgba(196,154,250,.4);
+}
+  /* BROOQ PREMIUM FOOTER */
+.footer{
+  border-top:1px solid rgba(196,154,250,.2);
+}
+
+.footer a{
+  transition:color .3s ease,transform .3s ease;
+}
+
+.footer a:hover{
+  color:#c49afa;
+  transform:translateX(4px);
+}
+
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);
+  letter-spacing:.4px;
 }
 </style>
 </head>
